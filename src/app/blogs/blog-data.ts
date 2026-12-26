@@ -12,6 +12,7 @@ import { lajpatNagarCarpetAreaPost } from "./lajpat-nagar-carpet-area-post";
 import { builderFloorPossessionPost } from "./builder-floor-possession-post";
 import { lajpatNagarTerraceRightsPost } from "./lajpat-nagar-terrace-rights-post";
 import { builderFloorLiftBackupPost } from "./builder-floor-lift-backup-post";
+import { builderFloorDaylightPost } from "./builder-floor-daylight-post";
 
 export type BlogMetric = {
   label: string;
@@ -44,6 +45,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  builderFloorDaylightPost,
   builderFloorLiftBackupPost,
   lajpatNagarTerraceRightsPost,
   builderFloorPossessionPost,
